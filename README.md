@@ -21,10 +21,15 @@ The purpose of this repository is to be a centralized directory of all files and
 
 ### # Udacity Nanodegrees
 1. [**Business Analytics**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Business%20Analytics)
-2. [**Data and Analytics**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Data%20and%20Analytics)
+2. [**Data and Analytics (Data Analyst)**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Data%20and%20Analytics)
+    * [**Explore US Bikeshare Data**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Data%20and%20Analytics/Explore%20US%20Bikeshare%20Data)
+    * [**Investigate a Dataset - FBI Gun Permit and US Census**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Data%20and%20Analytics/Investigate%20a%20Dataset%20-%20FBI%20Gun%20Permit%20and%20US%20Census)
+    * [**WeRateDogs Data Wrangling**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Data%20and%20Analytics/WeRateDogs%20Data%20Wrangling)
 3. [**Artificial Intelligence: Machine Learning**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Artificial%20Intelligence%20Machine%20Learning)
+    * [**Predicting Boston Housing Prices**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Artificial%20Intelligence%20Machine%20Learning/Predicting%20Boston%20Housing%20Prices)
+    * [**Finding Donors**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Artificial%20Intelligence%20Machine%20Learning/Finding%20Donors)
+    * [**Creating Customer Segments**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Artificial%20Intelligence%20Machine%20Learning/Creating%20Customer%20Segments)
 4. [**Programming for Data Science with Python**](https://github.com/jedraynes/learningdatascience/tree/main/Udacity/Programming%20for%20Data%20Science%20with%20Python)
-5. **Data Analyst**
 
 ### # edX
 1. [**GTx MGT6203x: Data Analytics in Business**](https://github.com/jedraynes/learningdatascience/tree/main/edX/Georgia%20Tech%20MicroMasters/MGT6203x%20Data%20Analytics%20for%20Business)
